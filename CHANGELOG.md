@@ -8,6 +8,12 @@ Before a release, `./gradlew releaseChangelog` turns *Unreleased* into the relea
 
 ## [Unreleased]
 
+## [4.0.1] - 2026-12-01
+
+### Fixed
+
+- Opening the camouflage menu of a block entity no longer crashes with an `AbstractMethodError` in the Fabric (1.20.1, 1.21.1, 1.21.11) and Forge (1.20.1) release jars: OMLib's `CamoHost` and `OwnedHost` used method names the remapper did not rename (NeoForge was not affected)
+
 ## [4.0.0] - 2026-11-03
 
 ### Added
