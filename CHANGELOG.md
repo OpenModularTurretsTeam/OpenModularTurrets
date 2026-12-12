@@ -17,6 +17,7 @@ Before a release, `./gradlew releaseChangelog` turns *Unreleased* into the relea
 - The turret item tooltip (with shift) and the Jade tooltip of a turret show its optimal range and its turn rate
 - Turret API: `TurretStats.Builder.falloff(optimalShare, damageAtMaxRange)` and `turnRate(degreesPerTick)`; `TurretProjectile` has `damage(Entity)`, `damage(float, Entity)`, `damageFactor(…)`, `ampDamage(…)` and `hitPoint(…)` for projectiles with the range falloff
 - Config: `turrets.aimTolerance` and, in every turret section, `optimalRange`, `falloffDamage` and `turnRate`
+- Arabic translation (`ar_sa`)
 
 ### Changed
 
